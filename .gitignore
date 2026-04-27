@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables (never commit secrets)
+.env
+
+# Lambda deployment artifacts
+package/
+kantata-mcp.zip
+
+# Claude Code local overrides
+.claude/settings.local.json
+.claude/worktrees/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
